@@ -4,6 +4,7 @@
 //   - är svar.ok false? kasta: throw new Error(`Kunde inte hämta prylar (${svar.status})`)
 //   - annars: return (await svar.json()) as Pryl[];
 // (fetch kastar inte fel för 404/500, därför måste du kolla svar.ok själv.)
+
 import type { Pryl } from "../types.ts";
 // Hämtar prylar från JSON-filen.
 export async function hamtaPrylar(signal?: AbortSignal): Promise<Pryl[]> { // signal används för att kunna avbryta hämtningen.
